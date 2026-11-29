@@ -20,6 +20,7 @@ outputs/<video name>, with --start/--end outputs/<video name>_<start>-<end>s).
 
 import argparse
 import logging
+import sys
 from pathlib import Path
 
 from exmr.assets import DEFAULT_CHECKPOINT_DIR, Assets
@@ -36,7 +37,19 @@ PRESETS = {
 }  # fmt: skip
 
 
+def _enable_macos_mps():
+    """Turn on the MPS port. ExMR itself has no device flag."""
+    root = Path(__file__).resolve().parents[1]
+    if str(root) not in sys.path:
+        sys.path.insert(0, str(root))
+    if sys.platform == "darwin":
+        from macos_support import enable_mps_support
+
+        enable_mps_support()
+
+
 def main():
+    _enable_macos_mps()
     parser = argparse.ArgumentParser(
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
     )
