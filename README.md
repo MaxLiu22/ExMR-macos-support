@@ -18,7 +18,10 @@ This pass covers inference in the default `balanced` mode (YOLO11m + Sapiens2-1B
 
 For the patch list, the environment, and the exact commands, see **[macos_support/README.md](macos_support/README.md)**.
 
-## Preview
+## Demo
+
+https://github.com/user-attachments/assets/e654366a-cf9f-4f0b-b419-0fb41aa336db
+
 
 The three-panel preview (input, camera-frame mesh, world-frame mesh after foot lock) comes from [`macos_support/make_preview_video.py`](macos_support/make_preview_video.py). Upstream ExMR draws `*_incam.mp4`, `*_global.mp4`, and `*_incam_global.mp4` with nvdiffrast, which is CUDA-only, so this port always passes `--no_render`. The preview does not use nvdiffrast. Foot lock is applied only while building that video; `results.pt` stays as ExMR wrote it.
 
