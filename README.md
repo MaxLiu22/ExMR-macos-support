@@ -75,8 +75,6 @@ Questions, collaboration ideas, and commercial inquiries are welcome. If you nee
 
 ## License & credit
 
-This repository keeps the upstream terms in [LICENSE](LICENSE): educational, research, and non-profit use, with commercial use requiring permission from the upstream copyright holders.
+This repository's code is released under the [MIT License](LICENSE).
 
-Upstream [ExMR](https://github.com/twehrbein/ExMR) is by [Tom Wehrbein](https://www.tnt.uni-hannover.de/en/staff/wehrbein/) and [Bodo Rosenhahn](https://www.tnt.uni-hannover.de/en/staff/rosenhahn/). Third-party dependencies keep their own licenses.
-
-The foot-lock sources in `macos_support/vendor/mocap/` are adapted from [RGB MoCap](https://github.com/toyxyz/toyxyz_RGBMocap) (ToyXYZ). On Apple Silicon the leg step uses the Python solver shipped with that code. Hand locks are left off.
+Upstream code keeps its own license. [ExMR](https://github.com/twehrbein/ExMR) remains under its original [license](licenses/ExMR_LICENSE.txt); other upstream projects and third-party dependencies do the same. Credit for the core method belongs to [Tom Wehrbein](https://www.tnt.uni-hannover.de/en/staff/wehrbein/) and [Bodo Rosenhahn](https://www.tnt.uni-hannover.de/en/staff/rosenhahn/).
